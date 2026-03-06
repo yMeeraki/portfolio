@@ -1,5 +1,5 @@
 import { Moon, Sun } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 function ThemeToggle() {
   const [isDarkMode, setIsDarkMode] = useState(false);
@@ -17,10 +17,7 @@ function ThemeToggle() {
   }, [isDarkMode]);
 
   return (
-    <button
-      onClick={toggleTheme}
-      className="absolute top-0 right-0 p-4 cursor-pointer"
-    >
+    <button onClick={toggleTheme} className=" p-4 cursor-pointer">
       {isDarkMode ? (
         <Sun className="h-6 w-6 text-yellow-300" />
       ) : (

@@ -41,7 +41,7 @@
     0%,
     100% {
       opacity: 0;
-      transform: translateY(20);
+      transform: translateY(20px);
     }
     50% {
       opacity: 1;
@@ -69,7 +69,7 @@
     --background: 220 20% 98%; /* Light sky-grey */
     --foreground: 222 47% 11%; /* Deep navy (90% contrast) */
 
-    --primary: 221 83% 53%; /* Modern Blue accent */
+    --primary: 221 83% 33%; /* Modern Blue accent */
     --secondary: 220 14% 90%; /* Subtle grey for sidebars/tabs */
     --card: 0 0% 100%; /* Clean white cards */
     --border: 220 13% 91%;
@@ -86,14 +86,14 @@
     --border: 222 47% 15%;
   }
 
-  *{
+  * {
     @apply border-border;
   }
-  html{
+  html {
     @apply scroll-smooth;
   }
-  body{
-    @apply transition-colors duration-300;
+  body {
+    @apply bg-background text-foreground transition-colors duration-300;
   }
 }
 
@@ -110,9 +110,9 @@
   }
 }
 
-@utility star { 
+@utility star {
   @apply absolute rounded-full bg-white;
-  /* box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.4); */
+  box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.4);
 }
 
 @utility meteor {
@@ -120,9 +120,9 @@
   box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.4);
 }
 
-#root{
-  max-width:100%;
-  margin:0 auto;
+#root {
+  max-width: 100%;
+  margin: 0 auto;
   padding: 0;
-  text-align:center;
+  text-align: center;
 }

@@ -1,4 +1,5 @@
 import BackgroundAnimation from "../components/BackgroundAnimation.jsx";
+import NavBar from "../components/NavBar.jsx";
 import ThemeToggle from "../components/ThemeToggle.jsx";
 
 function HomePage() {
@@ -7,12 +8,12 @@ function HomePage() {
       <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
         {/* BackgroundAnimation Effect */}
         <BackgroundAnimation />
-        {/* Theme Toggle */}
-        <ThemeToggle />
+        {/* Theme Toggle
+        <ThemeToggle /> */}
 
         {/* NavBar */}
-
-        {/* MainContent */}
+        <NavBar />
+        {/* Main Content */}
 
         {/* Footer */}
       </div>
