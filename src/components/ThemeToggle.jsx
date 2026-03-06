@@ -13,7 +13,7 @@ function ThemeToggle() {
     }
   };
   return (
-    <button onClick={toggleTheme} className="absolute top-0 right-0 p-4">
+    <button onClick={toggleTheme} className="absolute top-0 right-0 p-4 cursor-pointer">
       {isDarkMode ? (
         <Sun className="h-6 w-6 text-yellow-300" />
       ) : (
