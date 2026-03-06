@@ -12,8 +12,15 @@ function ThemeToggle() {
       setIsDarkMode(true);
     }
   };
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", isDarkMode);
+  }, [isDarkMode]);
+
   return (
-    <button onClick={toggleTheme} className="absolute top-0 right-0 p-4 cursor-pointer">
+    <button
+      onClick={toggleTheme}
+      className="absolute top-0 right-0 p-4 cursor-pointer"
+    >
       {isDarkMode ? (
         <Sun className="h-6 w-6 text-yellow-300" />
       ) : (
