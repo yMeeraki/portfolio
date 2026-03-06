@@ -1,6 +1,6 @@
 import BackgroundAnimation from "../components/BackgroundAnimation.jsx";
+import HeaderSection from "../components/HeaderSection.jsx";
 import NavBar from "../components/NavBar.jsx";
-import ThemeToggle from "../components/ThemeToggle.jsx";
 
 function HomePage() {
   return (
@@ -14,7 +14,7 @@ function HomePage() {
         {/* NavBar */}
         <NavBar />
         {/* Main Content */}
-
+        <HeaderSection />
         {/* Footer */}
       </div>
     </>
