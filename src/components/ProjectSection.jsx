@@ -29,7 +29,7 @@ function ProjectSection() {
         "Personal portfolio website showcasing projects, technical skills, and experience with responsive design and modern UI layout.",
       tech: ["React", "Tailwind CSS", "JavaScript"],
       github: "https://github.com/yMeeraki/portfolio",
-      live: "",
+      live: "https://yukti-gupta-portfolio.netlify.app/",
     },
   ];
   return (
