@@ -46,7 +46,7 @@ function ProjectSection() {
                     className="w-full h-full object-cover rounded-lg"
                   />
                 </div>
-                <div className="flip-card-back flex flex-col gap-5 p-6 bg-foreground/10 backdrop-blur-xs">
+                <div className="flip-card-back flex flex-col gap-5 p-6 bg-card/10 backdrop-blur-xs">
                   <h3 className="text-xl text-secondary">{project.name}</h3>
                   <p className="text-foreground/80 text-sm ">{project.description}</p>
 
