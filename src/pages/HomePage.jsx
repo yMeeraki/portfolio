@@ -1,3 +1,4 @@
+import AboutSection from "../components/AboutSection.jsx";
 import BackgroundAnimation from "../components/BackgroundAnimation.jsx";
 import HeaderSection from "../components/HeaderSection.jsx";
 import NavBar from "../components/NavBar.jsx";
@@ -8,13 +9,12 @@ function HomePage() {
       <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
         {/* BackgroundAnimation Effect */}
         <BackgroundAnimation />
-        {/* Theme Toggle
-        <ThemeToggle /> */}
 
         {/* NavBar */}
         <NavBar />
         {/* Main Content */}
         <HeaderSection />
+        <AboutSection className="fade-in"/>
         {/* Footer */}
       </div>
     </>
