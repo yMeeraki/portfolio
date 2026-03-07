@@ -21,7 +21,7 @@ function SkillsSection() {
   ];
 
   return (
-    <section className="py-28 overflow-hidden">
+    <section className="py-28 overflow-hidden bg-foreground/40 text-background">
       <h2 className="text-4xl font-bold text-center mb-16">Skills</h2>
 
       <div className="relative overflow-hidden">
