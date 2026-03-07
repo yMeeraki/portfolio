@@ -1,6 +1,7 @@
 import AboutSection from "../components/AboutSection.jsx";
 import BackgroundAnimation from "../components/BackgroundAnimation.jsx";
 import ExperienceTimeline from "../components/ExperienceTimeline.jsx";
+import Footer from "../components/Footer.jsx";
 import HeaderSection from "../components/HeaderSection.jsx";
 import NavBar from "../components/NavBar.jsx";
 import ProjectSection from "../components/ProjectSection.jsx";
@@ -22,6 +23,7 @@ function HomePage() {
         <ProjectSection />
         <ExperienceTimeline />
         {/* Footer */}
+        <Footer />
       </div>
     </>
   );

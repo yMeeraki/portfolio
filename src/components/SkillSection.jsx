@@ -5,18 +5,18 @@ import {
   Globe,
   Cpu,
   Layers,
-  GitCommit,
 } from "lucide-react";
+import { FaCss3, FaGithub, FaHtml5, FaJs, FaReact } from "react-icons/fa";
 
 function SkillsSection() {
   const skills = [
-    { name: "HTML5", icon: <FileCode /> },
-    { name: "CSS3", icon: <Layers /> },
-    { name: "JavaScript", icon: <Code /> },
-    { name: "React", icon: <Cpu /> },
+    { name: "HTML5", icon: <FaHtml5/> },
+    { name: "CSS3", icon: <FaCss3 /> },
+    { name: "JavaScript", icon: <FaJs /> },
+    { name: "React", icon: <FaReact /> },
     { name: "jQuery", icon: <Code /> },
     { name: "Git", icon: <GitBranch /> },
-    { name: "Github", icon: <GitCommit /> },
+    { name: "Github", icon: <FaGithub /> },
     { name: "Web", icon: <Globe /> },
   ];
 

@@ -1,7 +1,11 @@
+import scriblio from "../assets/images/scibilio.png";
+import crypto from "../assets/images/crypto.png";
+import portfolio from "../assets/images/portfolio.png";
+
 function ProjectSection() {
   const projects = [
     {
-      img: "https://placehold.co/600x400",
+      img: scriblio,
       name: "Scriblio – Blog Application",
       description:
         "A responsive blog platform built with Vanilla JavaScript and Tailwind CSS that allows users to create, edit, search, and manage blog posts with full CRUD functionality.",
@@ -10,7 +14,7 @@ function ProjectSection() {
       live: "https://scriblio.netlify.app/",
     },
     {
-      img: "https://placehold.co/600x400",
+      img: crypto,
       name: "Crypto Store – Cryptocurrency Dashboard",
       description:
         "A responsive cryptocurrency dashboard featuring sidebar navigation and flip-card UI to display crypto information.",
@@ -19,7 +23,7 @@ function ProjectSection() {
       live: "https://crypto-store-singlepage.netlify.app/",
     },
     {
-      img: "https://placehold.co/600x400",
+      img: portfolio,
       name: "Developer Portfolio",
       description:
         "Personal portfolio website showcasing projects, technical skills, and experience with responsive design and modern UI layout.",
@@ -39,16 +43,18 @@ function ProjectSection() {
               className="flip-card hover:scale-105 transition-transform duration-300 hover:cursor-pointer "
             >
               <div className="flip-card-inner">
-                <div className="flip-card-front">
+                <div className="flip-card-front flex items-center justify-center bg-card/10 p-3">
                   <img
                     src={project.img}
                     alt={project.name}
-                    className="w-full h-full object-cover rounded-lg"
+                    className="max-w-full max-h-full object-contain rounded-lg"
                   />
                 </div>
                 <div className="flip-card-back flex flex-col gap-5 p-6 bg-card/10 backdrop-blur-xs">
                   <h3 className="text-xl text-secondary">{project.name}</h3>
-                  <p className="text-foreground/80 text-sm ">{project.description}</p>
+                  <p className="text-foreground/80 text-sm ">
+                    {project.description}
+                  </p>
 
                   <div className="flex flex-wrap justify-center gap-2">
                     {project.tech.map((tech, i) => (

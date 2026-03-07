@@ -9,7 +9,6 @@ function NavBar() {
     { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
     { name: "Experience", href: "#experience" },
-    { name: "Contact", href: "#contact" },
   ];
 
   const [scrolling, setScrolling] = useState(false);
@@ -30,7 +29,6 @@ function NavBar() {
       ${scrolling ? "bg-background/70 backdrop-blur-md shadow-lg" : "bg-transparent"}`}
     >
       <div className="container flex justify-between items-center px-8 py-4">
-
         {/* Logo */}
         <a
           className="tracking-widest text-primary text-xl font-bold flex items-center"
@@ -54,7 +52,6 @@ function NavBar() {
 
         {/* Right Side Controls */}
         <div className="flex items-center gap-4">
-
           <ThemeToggle />
 
           {/* Hamburger Button */}
@@ -64,7 +61,6 @@ function NavBar() {
           >
             {menuOpen ? <X size={26} /> : <Menu size={26} />}
           </button>
-
         </div>
       </div>
 
