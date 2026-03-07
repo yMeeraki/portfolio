@@ -2,6 +2,7 @@ import AboutSection from "../components/AboutSection.jsx";
 import BackgroundAnimation from "../components/BackgroundAnimation.jsx";
 import HeaderSection from "../components/HeaderSection.jsx";
 import NavBar from "../components/NavBar.jsx";
+import ProjectSection from "../components/ProjectSection.jsx";
 import SkillSection from "../components/SkillSection.jsx";
 
 function HomePage() {
@@ -17,6 +18,7 @@ function HomePage() {
         <HeaderSection />
         <AboutSection />
         <SkillSection />
+        <ProjectSection />
         {/* Footer */}
       </div>
     </>
