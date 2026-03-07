@@ -4,7 +4,7 @@ function HeaderSection() {
       id="home"
       className="relative min-h-screen flex items-center justify-center"
     >
-      <section className="container text-center space-y-6 bg-background/80">
+      <section className="container text-center space-y-6">
         <h1 className="text-4xl md:text-6xl font-bold text-foreground">
           Hi, I'm <span className="text-primary">Yukti Gupta</span>
         </h1>
