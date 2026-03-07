@@ -9,29 +9,33 @@ function HeaderSection() {
           Hi, I'm <span className="text-primary">Yukti Gupta</span>
         </h1>
 
-        <h3 className="text-xl md:text-2xl text-foreground/80">
-          I am a{" "}
-          <span className="text-secondary font-semibold">Web Developer</span>
+        <h3 className="text-xl md:text-2xl text-secondary font-semibold">
+          Frontend / Web Developer
         </h3>
 
-        <p className="max-w-xl mx-auto text-foreground/70">
-          I build modern, responsive web applications using React, JavaScript,
-          and modern frontend technologies.
+        <p className="max-w-xl mx-auto text-foreground/80">
+          I build responsive and user-friendly web applications using
+          <span className="text-primary">
+            {" "}
+            HTML, CSS, JavaScript, and React
+          </span>
+          . I enjoy turning ideas into clean, functional interfaces and creating
+          smooth user experiences across devices.
         </p>
 
         <div className="flex justify-center gap-4 pt-4">
           <a
-            href="#projects"
-            className="px-6 py-3 bg-primary text-black rounded-lg hover:opacity-80 transition"
+            href="https://github.com/yMeeraki"
+            className="px-6 py-3 bg-primary text-black rounded-lg hover:bg-secondary transition"
           >
-            View Projects
+            Github
           </a>
 
           <a
-            href="#contact"
-            className="px-6 py-3 border border-primary text-primary rounded-lg hover:bg-primary hover:text-black transition"
+            href="https://www.linkedin.com/in/yukti-gupta-developer"
+            className="px-6 py-3 border border-primary text-primary rounded-lg hover:bg-secondary hover:text-black transition"
           >
-            Contact Me
+            LinkedIn
           </a>
         </div>
       </section>
