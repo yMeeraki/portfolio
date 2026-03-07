@@ -15,7 +15,7 @@
   --animate-fade-in: fade-in 0.7s ease-out forwards;
   --animate-fade-in-delay-1: fade-in 0.7s ease-out 0.4s forwards;
   --animate-fade-in-delay-2: fade-in 0.7s ease-out 0.8s forwards;
-  --animate-meteor: meteor 5s linear infinite;
+  --animate-marquee: marquee 20s linear infinite;
 
   @keyframes float {
     0%,
@@ -48,17 +48,12 @@
     }
   }
 
-  @keyframes meteor {
+  @keyframes marquee {
     0% {
-      opacity: 1;
-      transform: rotate(215deg) translateX(0);
-    }
-    70% {
-      opacity: 1;
+      transform: translateX(0);
     }
     100% {
-      opacity: 0;
-      transform: rotate(215deg) translateX(31.25rem);
+      transform: translateX(-50%);
     }
   }
 }

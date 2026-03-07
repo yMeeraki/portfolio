@@ -2,6 +2,7 @@ import AboutSection from "../components/AboutSection.jsx";
 import BackgroundAnimation from "../components/BackgroundAnimation.jsx";
 import HeaderSection from "../components/HeaderSection.jsx";
 import NavBar from "../components/NavBar.jsx";
+import SkillSection from "../components/SkillSection.jsx";
 
 function HomePage() {
   return (
@@ -14,7 +15,8 @@ function HomePage() {
         <NavBar />
         {/* Main Content */}
         <HeaderSection />
-        <AboutSection className="fade-in"/>
+        <AboutSection />
+        <SkillSection />
         {/* Footer */}
       </div>
     </>
